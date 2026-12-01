@@ -98,6 +98,8 @@ If you do not see this, then feel free to grab an exec who can help you figure o
 
 **NOTE:** We use play mode here specifically since the scene view framerate is somewhere between 0-1fps when the scene view is not actively being interacted with, so for previewing shader animations, play mode is recommended.
 
+**NOTE(2):** Generally for animating shaders, this sort of approach is not recommended, as in Unity's built-in animation system you can reference material properties directly, and animate them over time by creating standard Unity animations. This lab is more for showing an example of the sort of stuff you *can* do only with shaders, rather than being an example of a good use for shaders, although this isn't exactly a bad use for shaders, rather it is more a pointless use since existing Unity functionality can do the same thing.
+
 ## 3. Committing changes
 
 To commit your changes, open up a command prompt within the directory of your project similar to the end of section one of [Lab One](../1_Fork/lab.md), and input the following commands:
