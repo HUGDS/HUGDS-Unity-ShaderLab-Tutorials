@@ -278,7 +278,7 @@ Feel free to set the colour to whatever you like, for the sake of this lab and t
 
 As you are messing with the colour on the material property, you should see the colour of the sphere changing in real time.
 
-And that's it for this lab! If you do not fully understand what each section of the shader does do not worry too much, as to some extent you can get away with shader programming without understanding every last detail of a shader in ShaderLab! However, it is recommended to understand what it is that makes up the shader, so if you would like more information on what makes up the shader, look to [appendix A](#appendix-a-an-explanation-of-the-shader-so-far).
+And that's it for this lab! If you do not fully understand what each section of the shader does do not worry too much, as to some extent you can get away with shader programming without understanding every last detail of a shader in ShaderLab! However, it is recommended to understand what it is that makes up the shader, so if you would like more information on what makes up the shader, look to [appendix A](#appendix-a-an-explanation-of-the-shader-so-far). Alternatively, feel free to ask an exec to explain the shader to you, since admittedly, Appendix A is a lot of reading.
 
 ## 5. Committing changes
 
@@ -684,6 +684,8 @@ As mentioned before, `CGPROGRAM` tells Unity that this section of the shader con
 Within this block, we declare two functions; `vert` and `frag`, which earlier in the file were declared as our `vertex` and `fragment` functions using `#pragma`.
 
 At the current state of the shader, the only thing that may differ from any prior knowledge of C-style languages (such as C#), is that we are calling some method called `UnityObjectToClipPos`. The exact functionality of this method is beyond the scope of this lab, but to put it simply, it takes the vertex positions and moves them to the correct place for the object to be rendered correctly. Feel free to remove it and then go back to Unity, to see what the object looks like without this method call. If you happen to have any knowledge of 3D rendering, this method call simply applied the model-view-projection matrix to the vertex.
+
+If you have any more questions about how ShaderLab shaders are structured, feel free to fetch one of the execs, who can help you with understanding the structure.
 
 ## Appendix B: What is a sorting queue?
 
