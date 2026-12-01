@@ -12,7 +12,7 @@ Start by right-clicking in the 'Project' view within the 'Assets directory and s
 
 Feel free to right click on the new material and select `Rename` to give it an appropriate name. For the duration of these labs, the material will be called 'MyMaterial'.
 
-Now drag the material from the 'Project' view into the sphere within the 'Scene' view. You should see the sphere become lighter in shade from the new material, and if you select the sphere in the 'Hierarchy' you should see that in the inspector at the bottom the sphere has a component called 'MyMaterial'.
+Now drag the material from the 'Project' view into the sphere within the 'Scene' view. You should see the sphere become lighter in shade from the new material, and if you select the sphere in the 'Hierarchy' you should see that in the inspector at the bottom the sphere has a component called 'MyMaterial'. If Unity does not let you drag the material onto the sphere, you can select the sphere and then in the inspector set element 0 of the `Materials` property of the sphere's Mesh Rendered to the newly created material.
 
 ![An image of the material on the sphere](Tutorial/Image/1.webp)
 
