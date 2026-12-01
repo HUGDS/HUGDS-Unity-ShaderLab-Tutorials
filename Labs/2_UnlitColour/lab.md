@@ -350,7 +350,7 @@ Shader "MyShaders/MyShader"
         };
 
         // Properties
-        float4 _Colour; // NEW
+        float4 _Colour;
 
         ENDCG
 
@@ -550,7 +550,7 @@ Shader "MyShaders/MyShader"
         };
 
         // Properties
-        float4 _Colour; // NEW
+        float4 _Colour;
 
         ENDCG
     }
