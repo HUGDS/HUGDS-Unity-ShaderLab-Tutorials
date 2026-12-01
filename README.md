@@ -10,7 +10,8 @@ This series of tutorials will walk through writing shaders using Unity's ShaderL
 2. [Creating an unlit shader](Labs/2_UnlitColour/lab.md),
 3. [Applying a texture](Labs/3_Textures/lab.md),
 4. [Adding phong lighting to the shader](Labs/4_Lighting/lab.md),
-5. [Simple animation](Labs/5_Animation/lab.md).
+5. [Simple animation](Labs/5_Animation/lab.md),
+6. [Dissolve Effect](Labs/6_Dissolve/lab.md).
 
 ## Notes:
 
