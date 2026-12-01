@@ -54,4 +54,6 @@ In the file select prompt that shows up, navigate to your workspace folder, then
 
 The Unity Hub should now show the project, from which the project can be clicked on to begin opening it in Unity.
 
+**NOTE:** Sometimes when opening the project, Unity will not open the last opened scene. Check to make sure that the scene name within the hierarchy says `SampleScene` and not something like `Untitled`.
+
 You are now ready to proceed to the [next lab](../2_UnlitColour/lab.md).
