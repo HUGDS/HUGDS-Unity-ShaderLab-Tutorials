@@ -224,3 +224,5 @@ and then
 ```
 git push
 ```
+
+You are now ready to proceed to the [next lab](../5_Animation/lab.md).

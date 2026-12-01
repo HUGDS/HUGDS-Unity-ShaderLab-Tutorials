@@ -300,6 +300,8 @@ and then
 git push
 ```
 
+You are now ready to proceed to the [next lab](../3_Textures/lab.md).
+
 ## Appendix A: An explanation of the shader so far
 
 Here is what the finished shader for this lab should look like:

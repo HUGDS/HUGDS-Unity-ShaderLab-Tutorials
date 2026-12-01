@@ -53,3 +53,5 @@ In the file select prompt that shows up, navigate to your workspace folder, then
 ![An imge showing the Unity Hub with one project](Tutorial/Image/OpenProject/1.webp)
 
 The Unity Hub should now show the project, from which the project can be clicked on to begin opening it in Unity.
+
+You are now ready to proceed to the [next lab](../2_UnlitColour/lab.md).

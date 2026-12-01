@@ -145,3 +145,5 @@ and then
 ```
 git push
 ```
+
+You are now ready to proceed to the [next lab](../4_Lighting/lab.md).
