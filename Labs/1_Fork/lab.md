@@ -48,7 +48,9 @@ Once open, you should be greeted by a screen similar to this one:
 
 From here either select `Import projects` or `Add` &rarr; `Add project from disk`.
 
-In the file select prompt that shows up, navigate to your workspace folder, then enter the folder matching the name of the forked repository and then select 'ShaderLab'.
+![An image showing the file to select](Tutorial/Image/OpenProject/2.webp)
+
+In the file select prompt that shows up, navigate to your workspace folder, then enter the folder matching the name of the forked repository and then select `ShaderLab`.
 
 ![An imge showing the Unity Hub with one project](Tutorial/Image/OpenProject/1.webp)
 
